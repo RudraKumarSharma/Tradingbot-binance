@@ -1,0 +1,2 @@
+2026-04-15 10:21:44 | INFO | BinanceFuturesClient | api_request method=POST path=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'price': '95000', 'timeInForce': 'GTC', 'timestamp': 1776248504000, 'recvWindow': 5000, 'signature': '***redacted***'}
+2026-04-15 10:21:44 | INFO | BinanceFuturesClient | api_response method=POST path=/fapi/v1/order status=200 body={'orderId': 9900112248, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0', 'avgPrice': '0.00'}
